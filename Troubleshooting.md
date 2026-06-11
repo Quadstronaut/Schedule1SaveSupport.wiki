@@ -8,7 +8,7 @@ S1SS checks for administrator rights on launch. If not elevated:
 2. Open the Start menu, type **PowerShell**, right-click **Windows PowerShell**, and select **Run as administrator**.
 3. Navigate to the script and run it again.
 
-Alternatively, right-click `saveSupport.ps1` and choose **Run with PowerShell** — Windows will prompt for elevation if needed.
+Alternatively, right-click `saveSupport.ps1` and choose **Run with PowerShell** — note this does **not** automatically elevate; if file operations silently fail, use the elevated window method above instead.
 
 ## Execution Policy
 
