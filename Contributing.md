@@ -31,4 +31,4 @@ Open an issue with the `enhancement` label. Describe what you want and why it is
 
 ## Questions
 
-Find the maintainer on the [Mission Control Discord](https://discord.gg/sjVmCufX3f).
+Find the maintainer on the [Mission Control Discord](https://discord.gg/Ug8CM86Bxv).

@@ -32,4 +32,4 @@ CC0-1.0 — public domain dedication. See [LICENSE](https://github.com/Quadstron
 
 ## Author
 
-Maintained by Quadstronaut. Questions welcome on the [Mission Control Discord](https://discord.gg/sjVmCufX3f).
+Maintained by Quadstronaut. Questions welcome on the [Mission Control Discord](https://discord.gg/Ug8CM86Bxv).
